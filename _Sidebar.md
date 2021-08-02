@@ -1,1 +1,0 @@
-Motor and battery sizing
